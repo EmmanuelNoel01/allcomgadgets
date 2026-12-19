@@ -1,0 +1,123 @@
+/* ═══════════════════════════════════════════════════════
+   ALLCOM GADGETS — Global CSS
+   Brand Colors:
+     Navy  : #1a1f5e  (primary)
+     Pink  : #e91e8c  (accent)
+     Light : #f4f5fb  (page bg)
+═══════════════════════════════════════════════════════ */
+
+:root {
+    --primary:        #1a1f5e;
+    --primary-dark:   #12163f;
+    --primary-light:  #2a3180;
+    --accent:         #e91e8c;
+    --accent-dark:    #c4186f;
+    --accent-light:   #ff4fa8;
+    --success:        #0ea472;
+    --info:           #0ea5c9;
+    --warning:        #f59e0b;
+    --danger:         #e53935;
+    --light:          #f4f5fb;
+    --dark:           #1a1f5e;
+    --text-muted:     #7b82a8;
+    --border:         #dde1f0;
+    --card-shadow:    0 2px 16px rgba(26,31,94,0.09);
+}
+
+* { box-sizing: border-box; }
+
+body {
+    background-color: var(--light);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #2c2f4a;
+}
+
+/* ── Navbar ──────────────────────────────────────────── */
+.navbar {
+    background: var(--primary) !important;
+    box-shadow: 0 0.15rem 1.75rem 0 rgba(26,31,94,0.2);
+}
+
+/* ── Cards ───────────────────────────────────────────── */
+.card {
+    border: none;
+    border-radius: 14px;
+    box-shadow: var(--card-shadow);
+}
+.card-header {
+    background-color: #f4f5fb;
+    border-bottom: 1px solid var(--border);
+    font-weight: 600;
+    color: var(--primary);
+}
+
+/* ── Tables ──────────────────────────────────────────── */
+.table th {
+    background-color: #eceef8;
+    border-bottom: 2px solid var(--border);
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+/* ── Form controls ───────────────────────────────────── */
+.form-control, .form-select {
+    border-radius: 10px;
+    border: 1.5px solid var(--border);
+    transition: border-color .15s, box-shadow .15s;
+}
+.form-control:focus, .form-select:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(233,30,140,0.12);
+}
+
+/* ── Buttons ─────────────────────────────────────────── */
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+.btn-primary:hover {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+}
+.btn-accent {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+}
+.btn-accent:hover {
+    background-color: var(--accent-dark);
+    border-color: var(--accent-dark);
+    color: #fff;
+}
+
+/* ── Dashboard stat cards ────────────────────────────── */
+.dashboard-card {
+    border-left: 0.3rem solid;
+    border-radius: 14px;
+}
+.dashboard-card.primary { border-left-color: var(--primary); }
+.dashboard-card.accent  { border-left-color: var(--accent); }
+.dashboard-card.success { border-left-color: var(--success); }
+.dashboard-card.warning { border-left-color: var(--warning); }
+
+/* ── Login page ──────────────────────────────────────── */
+.login-container {
+    max-width: 450px;
+}
+
+/* ── Badges ──────────────────────────────────────────── */
+.badge.bg-primary { background-color: var(--primary) !important; }
+.badge.bg-accent  { background-color: var(--accent) !important; color: #fff; }
+
+/* ── Links ───────────────────────────────────────────── */
+a { color: var(--primary); }
+a:hover { color: var(--accent); }
+
+/* ── Scrollbar ───────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(26,31,94,0.2); border-radius: 6px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(233,30,140,0.4); }
